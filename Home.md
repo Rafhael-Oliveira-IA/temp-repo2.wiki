@@ -1,11 +1,47 @@
+# Server Info - Styller
 
-[Achievements.md](https://github.com/user-attachments/files/23590128/Achievements.md)
-[Atualizações.md](https://github.com/user-attachments/files/23590129/Atualizacoes.md)
-[Cidades.md](https://github.com/user-attachments/files/23590130/Cidades.md)
-[Colaboradores.md](https://github.com/user-attachments/files/23590131/Colaboradores.md)
-[Home.md](https://github.com/user-attachments/files/23590132/Home.md)
-[Items-Custom.md](https://github.com/user-attachments/files/23590133/Items-Custom.md)
-[Quests.md](https://github.com/user-attachments/files/23590134/Quests.md)
-[Raids.md](https://github.com/user-attachments/files/23590135/Raids.md)
-[Tasks.md](https://github.com/user-attachments/files/23590136/Tasks.md)
-[Znote-database.md](https://github.com/user-attachments/files/23590137/Znote-database.md)
+## Cidades
+1. Blood City
+2. Tiquanda
+3. Premium Island
+4. Addon City
+
+## Sistemas
+* [Tasks System]
+* Boss Room
+* Trade Offline
+* [Achievements]
+* Daily Reward
+* **Training Offline**
+* [Quests]
+* [Raids]
+* Guild Points
+* Lottery
+
+## Eventos
+* Battlefield
+* Zombie
+* Duca
+* Safezone
+* Capture the Flag
+
+## Items Custom
+* [Items Custom](https://github.com/luanluciano93/styller/wiki/Items-Custom)
+
+## Outros
+* Player Premium ganha 20% a mais de experiência dos monstros.
+* Deathcast: Anuncio de mortes por jogadores.
+* Anti-MC (máximo 4 por IP)
+* Recompensa por level.
+* Bless automático até level 50.
+* ServerSave de 3 em 3 horas.
+* Clean Database
+* Items comprados no site marcados com o nome do comprador.
+
+## Futuros updates:
+* adicionar o auto loot.
+* adicionar married system.
+* upgrade system.
+* arrumar segunda promotion
+* colocar yalahari quest
+* configurar o daily quest.
