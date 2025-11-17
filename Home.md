@@ -26,7 +26,7 @@
 * Capture the Flag
 
 ## Items Custom
-* [Items Custom](https://github.com/luanluciano93/styller/wiki/Items-Custom)
+* [Items Custom]
 
 ## Outros
 * Player Premium ganha 20% a mais de experiência dos monstros.
